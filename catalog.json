@@ -1,0 +1,2506 @@
+{
+  "categories": [
+    {
+      "id": "accounting",
+      "name": "Accounting",
+      "count": 15
+    },
+    {
+      "id": "asset_tracking",
+      "name": "Asset Tracking",
+      "count": 15
+    },
+    {
+      "id": "attendance",
+      "name": "Attendance",
+      "count": 15
+    },
+    {
+      "id": "budgets",
+      "name": "Budgets",
+      "count": 15
+    },
+    {
+      "id": "business",
+      "name": "Business",
+      "count": 15
+    },
+    {
+      "id": "calendars",
+      "name": "Calendars",
+      "count": 15
+    },
+    {
+      "id": "charts",
+      "name": "Charts",
+      "count": 15
+    },
+    {
+      "id": "data_analysis",
+      "name": "Data Analysis",
+      "count": 15
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "count": 15
+    },
+    {
+      "id": "finance",
+      "name": "Finance",
+      "count": 15
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness",
+      "count": 15
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "count": 15
+    },
+    {
+      "id": "inventory",
+      "name": "Inventory",
+      "count": 15
+    },
+    {
+      "id": "investing",
+      "name": "Investing",
+      "count": 15
+    },
+    {
+      "id": "lists",
+      "name": "Lists",
+      "count": 15
+    },
+    {
+      "id": "personal",
+      "name": "Personal",
+      "count": 15
+    },
+    {
+      "id": "planners_and_trackers",
+      "name": "Planners & Trackers",
+      "count": 15
+    },
+    {
+      "id": "projects",
+      "name": "Projects",
+      "count": 15
+    },
+    {
+      "id": "schedules",
+      "name": "Schedules",
+      "count": 15
+    },
+    {
+      "id": "task_management",
+      "name": "Task Management",
+      "count": 15
+    }
+  ],
+  "templates": [
+    {
+      "id": "accounting_01_executive_navy",
+      "category": "accounting",
+      "category_name": "Accounting",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/accounting/01_executive_navy.xlsx"
+    },
+    {
+      "id": "accounting_02_terracotta_warm",
+      "category": "accounting",
+      "category_name": "Accounting",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/accounting/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "accounting_03_forest_ledger",
+      "category": "accounting",
+      "category_name": "Accounting",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/accounting/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "accounting_04_slate_minimal",
+      "category": "accounting",
+      "category_name": "Accounting",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/accounting/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "accounting_05_midnight_gold",
+      "category": "accounting",
+      "category_name": "Accounting",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/accounting/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "accounting_06_ocean_teal",
+      "category": "accounting",
+      "category_name": "Accounting",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/accounting/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "accounting_07_plum_modern",
+      "category": "accounting",
+      "category_name": "Accounting",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/accounting/07_plum_modern.xlsx"
+    },
+    {
+      "id": "accounting_08_crimson_audit",
+      "category": "accounting",
+      "category_name": "Accounting",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/accounting/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "accounting_09_cobalt_corp",
+      "category": "accounting",
+      "category_name": "Accounting",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/accounting/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "accounting_10_olive_earth",
+      "category": "accounting",
+      "category_name": "Accounting",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/accounting/10_olive_earth.xlsx"
+    },
+    {
+      "id": "accounting_11_charcoal_mono",
+      "category": "accounting",
+      "category_name": "Accounting",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/accounting/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "accounting_12_amber_classic",
+      "category": "accounting",
+      "category_name": "Accounting",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/accounting/12_amber_classic.xlsx"
+    },
+    {
+      "id": "accounting_13_indigo_tech",
+      "category": "accounting",
+      "category_name": "Accounting",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/accounting/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "accounting_14_emerald_growth",
+      "category": "accounting",
+      "category_name": "Accounting",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/accounting/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "accounting_15_burgundy_serif",
+      "category": "accounting",
+      "category_name": "Accounting",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/accounting/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "asset_tracking_01_executive_navy",
+      "category": "asset_tracking",
+      "category_name": "Asset Tracking",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/asset_tracking/01_executive_navy.xlsx"
+    },
+    {
+      "id": "asset_tracking_02_terracotta_warm",
+      "category": "asset_tracking",
+      "category_name": "Asset Tracking",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/asset_tracking/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "asset_tracking_03_forest_ledger",
+      "category": "asset_tracking",
+      "category_name": "Asset Tracking",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/asset_tracking/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "asset_tracking_04_slate_minimal",
+      "category": "asset_tracking",
+      "category_name": "Asset Tracking",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/asset_tracking/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "asset_tracking_05_midnight_gold",
+      "category": "asset_tracking",
+      "category_name": "Asset Tracking",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/asset_tracking/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "asset_tracking_06_ocean_teal",
+      "category": "asset_tracking",
+      "category_name": "Asset Tracking",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/asset_tracking/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "asset_tracking_07_plum_modern",
+      "category": "asset_tracking",
+      "category_name": "Asset Tracking",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/asset_tracking/07_plum_modern.xlsx"
+    },
+    {
+      "id": "asset_tracking_08_crimson_audit",
+      "category": "asset_tracking",
+      "category_name": "Asset Tracking",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/asset_tracking/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "asset_tracking_09_cobalt_corp",
+      "category": "asset_tracking",
+      "category_name": "Asset Tracking",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/asset_tracking/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "asset_tracking_10_olive_earth",
+      "category": "asset_tracking",
+      "category_name": "Asset Tracking",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/asset_tracking/10_olive_earth.xlsx"
+    },
+    {
+      "id": "asset_tracking_11_charcoal_mono",
+      "category": "asset_tracking",
+      "category_name": "Asset Tracking",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/asset_tracking/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "asset_tracking_12_amber_classic",
+      "category": "asset_tracking",
+      "category_name": "Asset Tracking",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/asset_tracking/12_amber_classic.xlsx"
+    },
+    {
+      "id": "asset_tracking_13_indigo_tech",
+      "category": "asset_tracking",
+      "category_name": "Asset Tracking",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/asset_tracking/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "asset_tracking_14_emerald_growth",
+      "category": "asset_tracking",
+      "category_name": "Asset Tracking",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/asset_tracking/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "asset_tracking_15_burgundy_serif",
+      "category": "asset_tracking",
+      "category_name": "Asset Tracking",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/asset_tracking/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "attendance_01_executive_navy",
+      "category": "attendance",
+      "category_name": "Attendance",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/attendance/01_executive_navy.xlsx"
+    },
+    {
+      "id": "attendance_02_terracotta_warm",
+      "category": "attendance",
+      "category_name": "Attendance",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/attendance/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "attendance_03_forest_ledger",
+      "category": "attendance",
+      "category_name": "Attendance",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/attendance/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "attendance_04_slate_minimal",
+      "category": "attendance",
+      "category_name": "Attendance",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/attendance/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "attendance_05_midnight_gold",
+      "category": "attendance",
+      "category_name": "Attendance",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/attendance/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "attendance_06_ocean_teal",
+      "category": "attendance",
+      "category_name": "Attendance",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/attendance/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "attendance_07_plum_modern",
+      "category": "attendance",
+      "category_name": "Attendance",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/attendance/07_plum_modern.xlsx"
+    },
+    {
+      "id": "attendance_08_crimson_audit",
+      "category": "attendance",
+      "category_name": "Attendance",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/attendance/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "attendance_09_cobalt_corp",
+      "category": "attendance",
+      "category_name": "Attendance",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/attendance/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "attendance_10_olive_earth",
+      "category": "attendance",
+      "category_name": "Attendance",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/attendance/10_olive_earth.xlsx"
+    },
+    {
+      "id": "attendance_11_charcoal_mono",
+      "category": "attendance",
+      "category_name": "Attendance",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/attendance/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "attendance_12_amber_classic",
+      "category": "attendance",
+      "category_name": "Attendance",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/attendance/12_amber_classic.xlsx"
+    },
+    {
+      "id": "attendance_13_indigo_tech",
+      "category": "attendance",
+      "category_name": "Attendance",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/attendance/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "attendance_14_emerald_growth",
+      "category": "attendance",
+      "category_name": "Attendance",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/attendance/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "attendance_15_burgundy_serif",
+      "category": "attendance",
+      "category_name": "Attendance",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/attendance/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "budgets_01_executive_navy",
+      "category": "budgets",
+      "category_name": "Budgets",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/budgets/01_executive_navy.xlsx"
+    },
+    {
+      "id": "budgets_02_terracotta_warm",
+      "category": "budgets",
+      "category_name": "Budgets",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/budgets/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "budgets_03_forest_ledger",
+      "category": "budgets",
+      "category_name": "Budgets",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/budgets/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "budgets_04_slate_minimal",
+      "category": "budgets",
+      "category_name": "Budgets",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/budgets/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "budgets_05_midnight_gold",
+      "category": "budgets",
+      "category_name": "Budgets",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/budgets/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "budgets_06_ocean_teal",
+      "category": "budgets",
+      "category_name": "Budgets",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/budgets/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "budgets_07_plum_modern",
+      "category": "budgets",
+      "category_name": "Budgets",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/budgets/07_plum_modern.xlsx"
+    },
+    {
+      "id": "budgets_08_crimson_audit",
+      "category": "budgets",
+      "category_name": "Budgets",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/budgets/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "budgets_09_cobalt_corp",
+      "category": "budgets",
+      "category_name": "Budgets",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/budgets/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "budgets_10_olive_earth",
+      "category": "budgets",
+      "category_name": "Budgets",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/budgets/10_olive_earth.xlsx"
+    },
+    {
+      "id": "budgets_11_charcoal_mono",
+      "category": "budgets",
+      "category_name": "Budgets",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/budgets/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "budgets_12_amber_classic",
+      "category": "budgets",
+      "category_name": "Budgets",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/budgets/12_amber_classic.xlsx"
+    },
+    {
+      "id": "budgets_13_indigo_tech",
+      "category": "budgets",
+      "category_name": "Budgets",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/budgets/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "budgets_14_emerald_growth",
+      "category": "budgets",
+      "category_name": "Budgets",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/budgets/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "budgets_15_burgundy_serif",
+      "category": "budgets",
+      "category_name": "Budgets",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/budgets/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "business_01_executive_navy",
+      "category": "business",
+      "category_name": "Business",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/business/01_executive_navy.xlsx"
+    },
+    {
+      "id": "business_02_terracotta_warm",
+      "category": "business",
+      "category_name": "Business",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/business/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "business_03_forest_ledger",
+      "category": "business",
+      "category_name": "Business",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/business/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "business_04_slate_minimal",
+      "category": "business",
+      "category_name": "Business",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/business/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "business_05_midnight_gold",
+      "category": "business",
+      "category_name": "Business",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/business/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "business_06_ocean_teal",
+      "category": "business",
+      "category_name": "Business",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/business/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "business_07_plum_modern",
+      "category": "business",
+      "category_name": "Business",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/business/07_plum_modern.xlsx"
+    },
+    {
+      "id": "business_08_crimson_audit",
+      "category": "business",
+      "category_name": "Business",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/business/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "business_09_cobalt_corp",
+      "category": "business",
+      "category_name": "Business",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/business/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "business_10_olive_earth",
+      "category": "business",
+      "category_name": "Business",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/business/10_olive_earth.xlsx"
+    },
+    {
+      "id": "business_11_charcoal_mono",
+      "category": "business",
+      "category_name": "Business",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/business/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "business_12_amber_classic",
+      "category": "business",
+      "category_name": "Business",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/business/12_amber_classic.xlsx"
+    },
+    {
+      "id": "business_13_indigo_tech",
+      "category": "business",
+      "category_name": "Business",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/business/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "business_14_emerald_growth",
+      "category": "business",
+      "category_name": "Business",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/business/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "business_15_burgundy_serif",
+      "category": "business",
+      "category_name": "Business",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/business/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "calendars_01_executive_navy",
+      "category": "calendars",
+      "category_name": "Calendars",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/calendars/01_executive_navy.xlsx"
+    },
+    {
+      "id": "calendars_02_terracotta_warm",
+      "category": "calendars",
+      "category_name": "Calendars",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/calendars/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "calendars_03_forest_ledger",
+      "category": "calendars",
+      "category_name": "Calendars",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/calendars/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "calendars_04_slate_minimal",
+      "category": "calendars",
+      "category_name": "Calendars",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/calendars/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "calendars_05_midnight_gold",
+      "category": "calendars",
+      "category_name": "Calendars",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/calendars/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "calendars_06_ocean_teal",
+      "category": "calendars",
+      "category_name": "Calendars",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/calendars/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "calendars_07_plum_modern",
+      "category": "calendars",
+      "category_name": "Calendars",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/calendars/07_plum_modern.xlsx"
+    },
+    {
+      "id": "calendars_08_crimson_audit",
+      "category": "calendars",
+      "category_name": "Calendars",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/calendars/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "calendars_09_cobalt_corp",
+      "category": "calendars",
+      "category_name": "Calendars",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/calendars/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "calendars_10_olive_earth",
+      "category": "calendars",
+      "category_name": "Calendars",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/calendars/10_olive_earth.xlsx"
+    },
+    {
+      "id": "calendars_11_charcoal_mono",
+      "category": "calendars",
+      "category_name": "Calendars",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/calendars/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "calendars_12_amber_classic",
+      "category": "calendars",
+      "category_name": "Calendars",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/calendars/12_amber_classic.xlsx"
+    },
+    {
+      "id": "calendars_13_indigo_tech",
+      "category": "calendars",
+      "category_name": "Calendars",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/calendars/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "calendars_14_emerald_growth",
+      "category": "calendars",
+      "category_name": "Calendars",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/calendars/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "calendars_15_burgundy_serif",
+      "category": "calendars",
+      "category_name": "Calendars",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/calendars/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "charts_01_executive_navy",
+      "category": "charts",
+      "category_name": "Charts",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/charts/01_executive_navy.xlsx"
+    },
+    {
+      "id": "charts_02_terracotta_warm",
+      "category": "charts",
+      "category_name": "Charts",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/charts/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "charts_03_forest_ledger",
+      "category": "charts",
+      "category_name": "Charts",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/charts/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "charts_04_slate_minimal",
+      "category": "charts",
+      "category_name": "Charts",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/charts/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "charts_05_midnight_gold",
+      "category": "charts",
+      "category_name": "Charts",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/charts/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "charts_06_ocean_teal",
+      "category": "charts",
+      "category_name": "Charts",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/charts/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "charts_07_plum_modern",
+      "category": "charts",
+      "category_name": "Charts",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/charts/07_plum_modern.xlsx"
+    },
+    {
+      "id": "charts_08_crimson_audit",
+      "category": "charts",
+      "category_name": "Charts",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/charts/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "charts_09_cobalt_corp",
+      "category": "charts",
+      "category_name": "Charts",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/charts/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "charts_10_olive_earth",
+      "category": "charts",
+      "category_name": "Charts",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/charts/10_olive_earth.xlsx"
+    },
+    {
+      "id": "charts_11_charcoal_mono",
+      "category": "charts",
+      "category_name": "Charts",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/charts/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "charts_12_amber_classic",
+      "category": "charts",
+      "category_name": "Charts",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/charts/12_amber_classic.xlsx"
+    },
+    {
+      "id": "charts_13_indigo_tech",
+      "category": "charts",
+      "category_name": "Charts",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/charts/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "charts_14_emerald_growth",
+      "category": "charts",
+      "category_name": "Charts",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/charts/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "charts_15_burgundy_serif",
+      "category": "charts",
+      "category_name": "Charts",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/charts/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "data_analysis_01_executive_navy",
+      "category": "data_analysis",
+      "category_name": "Data Analysis",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/data_analysis/01_executive_navy.xlsx"
+    },
+    {
+      "id": "data_analysis_02_terracotta_warm",
+      "category": "data_analysis",
+      "category_name": "Data Analysis",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/data_analysis/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "data_analysis_03_forest_ledger",
+      "category": "data_analysis",
+      "category_name": "Data Analysis",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/data_analysis/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "data_analysis_04_slate_minimal",
+      "category": "data_analysis",
+      "category_name": "Data Analysis",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/data_analysis/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "data_analysis_05_midnight_gold",
+      "category": "data_analysis",
+      "category_name": "Data Analysis",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/data_analysis/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "data_analysis_06_ocean_teal",
+      "category": "data_analysis",
+      "category_name": "Data Analysis",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/data_analysis/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "data_analysis_07_plum_modern",
+      "category": "data_analysis",
+      "category_name": "Data Analysis",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/data_analysis/07_plum_modern.xlsx"
+    },
+    {
+      "id": "data_analysis_08_crimson_audit",
+      "category": "data_analysis",
+      "category_name": "Data Analysis",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/data_analysis/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "data_analysis_09_cobalt_corp",
+      "category": "data_analysis",
+      "category_name": "Data Analysis",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/data_analysis/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "data_analysis_10_olive_earth",
+      "category": "data_analysis",
+      "category_name": "Data Analysis",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/data_analysis/10_olive_earth.xlsx"
+    },
+    {
+      "id": "data_analysis_11_charcoal_mono",
+      "category": "data_analysis",
+      "category_name": "Data Analysis",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/data_analysis/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "data_analysis_12_amber_classic",
+      "category": "data_analysis",
+      "category_name": "Data Analysis",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/data_analysis/12_amber_classic.xlsx"
+    },
+    {
+      "id": "data_analysis_13_indigo_tech",
+      "category": "data_analysis",
+      "category_name": "Data Analysis",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/data_analysis/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "data_analysis_14_emerald_growth",
+      "category": "data_analysis",
+      "category_name": "Data Analysis",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/data_analysis/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "data_analysis_15_burgundy_serif",
+      "category": "data_analysis",
+      "category_name": "Data Analysis",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/data_analysis/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "education_01_executive_navy",
+      "category": "education",
+      "category_name": "Education",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/education/01_executive_navy.xlsx"
+    },
+    {
+      "id": "education_02_terracotta_warm",
+      "category": "education",
+      "category_name": "Education",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/education/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "education_03_forest_ledger",
+      "category": "education",
+      "category_name": "Education",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/education/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "education_04_slate_minimal",
+      "category": "education",
+      "category_name": "Education",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/education/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "education_05_midnight_gold",
+      "category": "education",
+      "category_name": "Education",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/education/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "education_06_ocean_teal",
+      "category": "education",
+      "category_name": "Education",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/education/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "education_07_plum_modern",
+      "category": "education",
+      "category_name": "Education",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/education/07_plum_modern.xlsx"
+    },
+    {
+      "id": "education_08_crimson_audit",
+      "category": "education",
+      "category_name": "Education",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/education/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "education_09_cobalt_corp",
+      "category": "education",
+      "category_name": "Education",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/education/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "education_10_olive_earth",
+      "category": "education",
+      "category_name": "Education",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/education/10_olive_earth.xlsx"
+    },
+    {
+      "id": "education_11_charcoal_mono",
+      "category": "education",
+      "category_name": "Education",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/education/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "education_12_amber_classic",
+      "category": "education",
+      "category_name": "Education",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/education/12_amber_classic.xlsx"
+    },
+    {
+      "id": "education_13_indigo_tech",
+      "category": "education",
+      "category_name": "Education",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/education/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "education_14_emerald_growth",
+      "category": "education",
+      "category_name": "Education",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/education/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "education_15_burgundy_serif",
+      "category": "education",
+      "category_name": "Education",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/education/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "finance_01_executive_navy",
+      "category": "finance",
+      "category_name": "Finance",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/finance/01_executive_navy.xlsx"
+    },
+    {
+      "id": "finance_02_terracotta_warm",
+      "category": "finance",
+      "category_name": "Finance",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/finance/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "finance_03_forest_ledger",
+      "category": "finance",
+      "category_name": "Finance",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/finance/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "finance_04_slate_minimal",
+      "category": "finance",
+      "category_name": "Finance",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/finance/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "finance_05_midnight_gold",
+      "category": "finance",
+      "category_name": "Finance",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/finance/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "finance_06_ocean_teal",
+      "category": "finance",
+      "category_name": "Finance",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/finance/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "finance_07_plum_modern",
+      "category": "finance",
+      "category_name": "Finance",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/finance/07_plum_modern.xlsx"
+    },
+    {
+      "id": "finance_08_crimson_audit",
+      "category": "finance",
+      "category_name": "Finance",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/finance/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "finance_09_cobalt_corp",
+      "category": "finance",
+      "category_name": "Finance",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/finance/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "finance_10_olive_earth",
+      "category": "finance",
+      "category_name": "Finance",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/finance/10_olive_earth.xlsx"
+    },
+    {
+      "id": "finance_11_charcoal_mono",
+      "category": "finance",
+      "category_name": "Finance",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/finance/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "finance_12_amber_classic",
+      "category": "finance",
+      "category_name": "Finance",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/finance/12_amber_classic.xlsx"
+    },
+    {
+      "id": "finance_13_indigo_tech",
+      "category": "finance",
+      "category_name": "Finance",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/finance/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "finance_14_emerald_growth",
+      "category": "finance",
+      "category_name": "Finance",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/finance/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "finance_15_burgundy_serif",
+      "category": "finance",
+      "category_name": "Finance",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/finance/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "fitness_01_executive_navy",
+      "category": "fitness",
+      "category_name": "Fitness",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/fitness/01_executive_navy.xlsx"
+    },
+    {
+      "id": "fitness_02_terracotta_warm",
+      "category": "fitness",
+      "category_name": "Fitness",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/fitness/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "fitness_03_forest_ledger",
+      "category": "fitness",
+      "category_name": "Fitness",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/fitness/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "fitness_04_slate_minimal",
+      "category": "fitness",
+      "category_name": "Fitness",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/fitness/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "fitness_05_midnight_gold",
+      "category": "fitness",
+      "category_name": "Fitness",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/fitness/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "fitness_06_ocean_teal",
+      "category": "fitness",
+      "category_name": "Fitness",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/fitness/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "fitness_07_plum_modern",
+      "category": "fitness",
+      "category_name": "Fitness",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/fitness/07_plum_modern.xlsx"
+    },
+    {
+      "id": "fitness_08_crimson_audit",
+      "category": "fitness",
+      "category_name": "Fitness",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/fitness/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "fitness_09_cobalt_corp",
+      "category": "fitness",
+      "category_name": "Fitness",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/fitness/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "fitness_10_olive_earth",
+      "category": "fitness",
+      "category_name": "Fitness",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/fitness/10_olive_earth.xlsx"
+    },
+    {
+      "id": "fitness_11_charcoal_mono",
+      "category": "fitness",
+      "category_name": "Fitness",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/fitness/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "fitness_12_amber_classic",
+      "category": "fitness",
+      "category_name": "Fitness",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/fitness/12_amber_classic.xlsx"
+    },
+    {
+      "id": "fitness_13_indigo_tech",
+      "category": "fitness",
+      "category_name": "Fitness",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/fitness/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "fitness_14_emerald_growth",
+      "category": "fitness",
+      "category_name": "Fitness",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/fitness/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "fitness_15_burgundy_serif",
+      "category": "fitness",
+      "category_name": "Fitness",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/fitness/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "health_01_executive_navy",
+      "category": "health",
+      "category_name": "Health",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/health/01_executive_navy.xlsx"
+    },
+    {
+      "id": "health_02_terracotta_warm",
+      "category": "health",
+      "category_name": "Health",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/health/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "health_03_forest_ledger",
+      "category": "health",
+      "category_name": "Health",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/health/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "health_04_slate_minimal",
+      "category": "health",
+      "category_name": "Health",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/health/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "health_05_midnight_gold",
+      "category": "health",
+      "category_name": "Health",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/health/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "health_06_ocean_teal",
+      "category": "health",
+      "category_name": "Health",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/health/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "health_07_plum_modern",
+      "category": "health",
+      "category_name": "Health",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/health/07_plum_modern.xlsx"
+    },
+    {
+      "id": "health_08_crimson_audit",
+      "category": "health",
+      "category_name": "Health",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/health/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "health_09_cobalt_corp",
+      "category": "health",
+      "category_name": "Health",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/health/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "health_10_olive_earth",
+      "category": "health",
+      "category_name": "Health",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/health/10_olive_earth.xlsx"
+    },
+    {
+      "id": "health_11_charcoal_mono",
+      "category": "health",
+      "category_name": "Health",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/health/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "health_12_amber_classic",
+      "category": "health",
+      "category_name": "Health",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/health/12_amber_classic.xlsx"
+    },
+    {
+      "id": "health_13_indigo_tech",
+      "category": "health",
+      "category_name": "Health",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/health/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "health_14_emerald_growth",
+      "category": "health",
+      "category_name": "Health",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/health/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "health_15_burgundy_serif",
+      "category": "health",
+      "category_name": "Health",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/health/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "inventory_01_executive_navy",
+      "category": "inventory",
+      "category_name": "Inventory",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/inventory/01_executive_navy.xlsx"
+    },
+    {
+      "id": "inventory_02_terracotta_warm",
+      "category": "inventory",
+      "category_name": "Inventory",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/inventory/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "inventory_03_forest_ledger",
+      "category": "inventory",
+      "category_name": "Inventory",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/inventory/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "inventory_04_slate_minimal",
+      "category": "inventory",
+      "category_name": "Inventory",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/inventory/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "inventory_05_midnight_gold",
+      "category": "inventory",
+      "category_name": "Inventory",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/inventory/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "inventory_06_ocean_teal",
+      "category": "inventory",
+      "category_name": "Inventory",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/inventory/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "inventory_07_plum_modern",
+      "category": "inventory",
+      "category_name": "Inventory",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/inventory/07_plum_modern.xlsx"
+    },
+    {
+      "id": "inventory_08_crimson_audit",
+      "category": "inventory",
+      "category_name": "Inventory",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/inventory/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "inventory_09_cobalt_corp",
+      "category": "inventory",
+      "category_name": "Inventory",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/inventory/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "inventory_10_olive_earth",
+      "category": "inventory",
+      "category_name": "Inventory",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/inventory/10_olive_earth.xlsx"
+    },
+    {
+      "id": "inventory_11_charcoal_mono",
+      "category": "inventory",
+      "category_name": "Inventory",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/inventory/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "inventory_12_amber_classic",
+      "category": "inventory",
+      "category_name": "Inventory",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/inventory/12_amber_classic.xlsx"
+    },
+    {
+      "id": "inventory_13_indigo_tech",
+      "category": "inventory",
+      "category_name": "Inventory",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/inventory/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "inventory_14_emerald_growth",
+      "category": "inventory",
+      "category_name": "Inventory",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/inventory/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "inventory_15_burgundy_serif",
+      "category": "inventory",
+      "category_name": "Inventory",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/inventory/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "investing_01_executive_navy",
+      "category": "investing",
+      "category_name": "Investing",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/investing/01_executive_navy.xlsx"
+    },
+    {
+      "id": "investing_02_terracotta_warm",
+      "category": "investing",
+      "category_name": "Investing",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/investing/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "investing_03_forest_ledger",
+      "category": "investing",
+      "category_name": "Investing",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/investing/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "investing_04_slate_minimal",
+      "category": "investing",
+      "category_name": "Investing",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/investing/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "investing_05_midnight_gold",
+      "category": "investing",
+      "category_name": "Investing",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/investing/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "investing_06_ocean_teal",
+      "category": "investing",
+      "category_name": "Investing",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/investing/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "investing_07_plum_modern",
+      "category": "investing",
+      "category_name": "Investing",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/investing/07_plum_modern.xlsx"
+    },
+    {
+      "id": "investing_08_crimson_audit",
+      "category": "investing",
+      "category_name": "Investing",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/investing/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "investing_09_cobalt_corp",
+      "category": "investing",
+      "category_name": "Investing",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/investing/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "investing_10_olive_earth",
+      "category": "investing",
+      "category_name": "Investing",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/investing/10_olive_earth.xlsx"
+    },
+    {
+      "id": "investing_11_charcoal_mono",
+      "category": "investing",
+      "category_name": "Investing",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/investing/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "investing_12_amber_classic",
+      "category": "investing",
+      "category_name": "Investing",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/investing/12_amber_classic.xlsx"
+    },
+    {
+      "id": "investing_13_indigo_tech",
+      "category": "investing",
+      "category_name": "Investing",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/investing/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "investing_14_emerald_growth",
+      "category": "investing",
+      "category_name": "Investing",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/investing/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "investing_15_burgundy_serif",
+      "category": "investing",
+      "category_name": "Investing",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/investing/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "lists_01_executive_navy",
+      "category": "lists",
+      "category_name": "Lists",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/lists/01_executive_navy.xlsx"
+    },
+    {
+      "id": "lists_02_terracotta_warm",
+      "category": "lists",
+      "category_name": "Lists",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/lists/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "lists_03_forest_ledger",
+      "category": "lists",
+      "category_name": "Lists",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/lists/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "lists_04_slate_minimal",
+      "category": "lists",
+      "category_name": "Lists",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/lists/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "lists_05_midnight_gold",
+      "category": "lists",
+      "category_name": "Lists",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/lists/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "lists_06_ocean_teal",
+      "category": "lists",
+      "category_name": "Lists",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/lists/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "lists_07_plum_modern",
+      "category": "lists",
+      "category_name": "Lists",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/lists/07_plum_modern.xlsx"
+    },
+    {
+      "id": "lists_08_crimson_audit",
+      "category": "lists",
+      "category_name": "Lists",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/lists/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "lists_09_cobalt_corp",
+      "category": "lists",
+      "category_name": "Lists",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/lists/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "lists_10_olive_earth",
+      "category": "lists",
+      "category_name": "Lists",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/lists/10_olive_earth.xlsx"
+    },
+    {
+      "id": "lists_11_charcoal_mono",
+      "category": "lists",
+      "category_name": "Lists",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/lists/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "lists_12_amber_classic",
+      "category": "lists",
+      "category_name": "Lists",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/lists/12_amber_classic.xlsx"
+    },
+    {
+      "id": "lists_13_indigo_tech",
+      "category": "lists",
+      "category_name": "Lists",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/lists/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "lists_14_emerald_growth",
+      "category": "lists",
+      "category_name": "Lists",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/lists/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "lists_15_burgundy_serif",
+      "category": "lists",
+      "category_name": "Lists",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/lists/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "personal_01_executive_navy",
+      "category": "personal",
+      "category_name": "Personal",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/personal/01_executive_navy.xlsx"
+    },
+    {
+      "id": "personal_02_terracotta_warm",
+      "category": "personal",
+      "category_name": "Personal",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/personal/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "personal_03_forest_ledger",
+      "category": "personal",
+      "category_name": "Personal",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/personal/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "personal_04_slate_minimal",
+      "category": "personal",
+      "category_name": "Personal",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/personal/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "personal_05_midnight_gold",
+      "category": "personal",
+      "category_name": "Personal",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/personal/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "personal_06_ocean_teal",
+      "category": "personal",
+      "category_name": "Personal",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/personal/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "personal_07_plum_modern",
+      "category": "personal",
+      "category_name": "Personal",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/personal/07_plum_modern.xlsx"
+    },
+    {
+      "id": "personal_08_crimson_audit",
+      "category": "personal",
+      "category_name": "Personal",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/personal/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "personal_09_cobalt_corp",
+      "category": "personal",
+      "category_name": "Personal",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/personal/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "personal_10_olive_earth",
+      "category": "personal",
+      "category_name": "Personal",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/personal/10_olive_earth.xlsx"
+    },
+    {
+      "id": "personal_11_charcoal_mono",
+      "category": "personal",
+      "category_name": "Personal",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/personal/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "personal_12_amber_classic",
+      "category": "personal",
+      "category_name": "Personal",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/personal/12_amber_classic.xlsx"
+    },
+    {
+      "id": "personal_13_indigo_tech",
+      "category": "personal",
+      "category_name": "Personal",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/personal/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "personal_14_emerald_growth",
+      "category": "personal",
+      "category_name": "Personal",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/personal/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "personal_15_burgundy_serif",
+      "category": "personal",
+      "category_name": "Personal",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/personal/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "planners_and_trackers_01_executive_navy",
+      "category": "planners_and_trackers",
+      "category_name": "Planners & Trackers",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/planners_and_trackers/01_executive_navy.xlsx"
+    },
+    {
+      "id": "planners_and_trackers_02_terracotta_warm",
+      "category": "planners_and_trackers",
+      "category_name": "Planners & Trackers",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/planners_and_trackers/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "planners_and_trackers_03_forest_ledger",
+      "category": "planners_and_trackers",
+      "category_name": "Planners & Trackers",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/planners_and_trackers/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "planners_and_trackers_04_slate_minimal",
+      "category": "planners_and_trackers",
+      "category_name": "Planners & Trackers",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/planners_and_trackers/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "planners_and_trackers_05_midnight_gold",
+      "category": "planners_and_trackers",
+      "category_name": "Planners & Trackers",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/planners_and_trackers/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "planners_and_trackers_06_ocean_teal",
+      "category": "planners_and_trackers",
+      "category_name": "Planners & Trackers",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/planners_and_trackers/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "planners_and_trackers_07_plum_modern",
+      "category": "planners_and_trackers",
+      "category_name": "Planners & Trackers",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/planners_and_trackers/07_plum_modern.xlsx"
+    },
+    {
+      "id": "planners_and_trackers_08_crimson_audit",
+      "category": "planners_and_trackers",
+      "category_name": "Planners & Trackers",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/planners_and_trackers/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "planners_and_trackers_09_cobalt_corp",
+      "category": "planners_and_trackers",
+      "category_name": "Planners & Trackers",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/planners_and_trackers/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "planners_and_trackers_10_olive_earth",
+      "category": "planners_and_trackers",
+      "category_name": "Planners & Trackers",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/planners_and_trackers/10_olive_earth.xlsx"
+    },
+    {
+      "id": "planners_and_trackers_11_charcoal_mono",
+      "category": "planners_and_trackers",
+      "category_name": "Planners & Trackers",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/planners_and_trackers/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "planners_and_trackers_12_amber_classic",
+      "category": "planners_and_trackers",
+      "category_name": "Planners & Trackers",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/planners_and_trackers/12_amber_classic.xlsx"
+    },
+    {
+      "id": "planners_and_trackers_13_indigo_tech",
+      "category": "planners_and_trackers",
+      "category_name": "Planners & Trackers",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/planners_and_trackers/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "planners_and_trackers_14_emerald_growth",
+      "category": "planners_and_trackers",
+      "category_name": "Planners & Trackers",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/planners_and_trackers/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "planners_and_trackers_15_burgundy_serif",
+      "category": "planners_and_trackers",
+      "category_name": "Planners & Trackers",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/planners_and_trackers/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "projects_01_executive_navy",
+      "category": "projects",
+      "category_name": "Projects",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/projects/01_executive_navy.xlsx"
+    },
+    {
+      "id": "projects_02_terracotta_warm",
+      "category": "projects",
+      "category_name": "Projects",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/projects/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "projects_03_forest_ledger",
+      "category": "projects",
+      "category_name": "Projects",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/projects/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "projects_04_slate_minimal",
+      "category": "projects",
+      "category_name": "Projects",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/projects/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "projects_05_midnight_gold",
+      "category": "projects",
+      "category_name": "Projects",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/projects/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "projects_06_ocean_teal",
+      "category": "projects",
+      "category_name": "Projects",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/projects/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "projects_07_plum_modern",
+      "category": "projects",
+      "category_name": "Projects",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/projects/07_plum_modern.xlsx"
+    },
+    {
+      "id": "projects_08_crimson_audit",
+      "category": "projects",
+      "category_name": "Projects",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/projects/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "projects_09_cobalt_corp",
+      "category": "projects",
+      "category_name": "Projects",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/projects/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "projects_10_olive_earth",
+      "category": "projects",
+      "category_name": "Projects",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/projects/10_olive_earth.xlsx"
+    },
+    {
+      "id": "projects_11_charcoal_mono",
+      "category": "projects",
+      "category_name": "Projects",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/projects/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "projects_12_amber_classic",
+      "category": "projects",
+      "category_name": "Projects",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/projects/12_amber_classic.xlsx"
+    },
+    {
+      "id": "projects_13_indigo_tech",
+      "category": "projects",
+      "category_name": "Projects",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/projects/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "projects_14_emerald_growth",
+      "category": "projects",
+      "category_name": "Projects",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/projects/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "projects_15_burgundy_serif",
+      "category": "projects",
+      "category_name": "Projects",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/projects/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "schedules_01_executive_navy",
+      "category": "schedules",
+      "category_name": "Schedules",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/schedules/01_executive_navy.xlsx"
+    },
+    {
+      "id": "schedules_02_terracotta_warm",
+      "category": "schedules",
+      "category_name": "Schedules",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/schedules/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "schedules_03_forest_ledger",
+      "category": "schedules",
+      "category_name": "Schedules",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/schedules/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "schedules_04_slate_minimal",
+      "category": "schedules",
+      "category_name": "Schedules",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/schedules/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "schedules_05_midnight_gold",
+      "category": "schedules",
+      "category_name": "Schedules",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/schedules/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "schedules_06_ocean_teal",
+      "category": "schedules",
+      "category_name": "Schedules",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/schedules/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "schedules_07_plum_modern",
+      "category": "schedules",
+      "category_name": "Schedules",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/schedules/07_plum_modern.xlsx"
+    },
+    {
+      "id": "schedules_08_crimson_audit",
+      "category": "schedules",
+      "category_name": "Schedules",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/schedules/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "schedules_09_cobalt_corp",
+      "category": "schedules",
+      "category_name": "Schedules",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/schedules/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "schedules_10_olive_earth",
+      "category": "schedules",
+      "category_name": "Schedules",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/schedules/10_olive_earth.xlsx"
+    },
+    {
+      "id": "schedules_11_charcoal_mono",
+      "category": "schedules",
+      "category_name": "Schedules",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/schedules/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "schedules_12_amber_classic",
+      "category": "schedules",
+      "category_name": "Schedules",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/schedules/12_amber_classic.xlsx"
+    },
+    {
+      "id": "schedules_13_indigo_tech",
+      "category": "schedules",
+      "category_name": "Schedules",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/schedules/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "schedules_14_emerald_growth",
+      "category": "schedules",
+      "category_name": "Schedules",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/schedules/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "schedules_15_burgundy_serif",
+      "category": "schedules",
+      "category_name": "Schedules",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/schedules/15_burgundy_serif.xlsx"
+    },
+    {
+      "id": "task_management_01_executive_navy",
+      "category": "task_management",
+      "category_name": "Task Management",
+      "title": "01 Executive Navy",
+      "filename": "01_executive_navy.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/task_management/01_executive_navy.xlsx"
+    },
+    {
+      "id": "task_management_02_terracotta_warm",
+      "category": "task_management",
+      "category_name": "Task Management",
+      "title": "02 Terracotta Warm",
+      "filename": "02_terracotta_warm.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/task_management/02_terracotta_warm.xlsx"
+    },
+    {
+      "id": "task_management_03_forest_ledger",
+      "category": "task_management",
+      "category_name": "Task Management",
+      "title": "03 Forest Ledger",
+      "filename": "03_forest_ledger.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/task_management/03_forest_ledger.xlsx"
+    },
+    {
+      "id": "task_management_04_slate_minimal",
+      "category": "task_management",
+      "category_name": "Task Management",
+      "title": "04 Slate Minimal",
+      "filename": "04_slate_minimal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/task_management/04_slate_minimal.xlsx"
+    },
+    {
+      "id": "task_management_05_midnight_gold",
+      "category": "task_management",
+      "category_name": "Task Management",
+      "title": "05 Midnight Gold",
+      "filename": "05_midnight_gold.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/task_management/05_midnight_gold.xlsx"
+    },
+    {
+      "id": "task_management_06_ocean_teal",
+      "category": "task_management",
+      "category_name": "Task Management",
+      "title": "06 Ocean Teal",
+      "filename": "06_ocean_teal.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/task_management/06_ocean_teal.xlsx"
+    },
+    {
+      "id": "task_management_07_plum_modern",
+      "category": "task_management",
+      "category_name": "Task Management",
+      "title": "07 Plum Modern",
+      "filename": "07_plum_modern.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/task_management/07_plum_modern.xlsx"
+    },
+    {
+      "id": "task_management_08_crimson_audit",
+      "category": "task_management",
+      "category_name": "Task Management",
+      "title": "08 Crimson Audit",
+      "filename": "08_crimson_audit.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/task_management/08_crimson_audit.xlsx"
+    },
+    {
+      "id": "task_management_09_cobalt_corp",
+      "category": "task_management",
+      "category_name": "Task Management",
+      "title": "09 Cobalt Corp",
+      "filename": "09_cobalt_corp.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/task_management/09_cobalt_corp.xlsx"
+    },
+    {
+      "id": "task_management_10_olive_earth",
+      "category": "task_management",
+      "category_name": "Task Management",
+      "title": "10 Olive Earth",
+      "filename": "10_olive_earth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/task_management/10_olive_earth.xlsx"
+    },
+    {
+      "id": "task_management_11_charcoal_mono",
+      "category": "task_management",
+      "category_name": "Task Management",
+      "title": "11 Charcoal Mono",
+      "filename": "11_charcoal_mono.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/task_management/11_charcoal_mono.xlsx"
+    },
+    {
+      "id": "task_management_12_amber_classic",
+      "category": "task_management",
+      "category_name": "Task Management",
+      "title": "12 Amber Classic",
+      "filename": "12_amber_classic.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/task_management/12_amber_classic.xlsx"
+    },
+    {
+      "id": "task_management_13_indigo_tech",
+      "category": "task_management",
+      "category_name": "Task Management",
+      "title": "13 Indigo Tech",
+      "filename": "13_indigo_tech.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/task_management/13_indigo_tech.xlsx"
+    },
+    {
+      "id": "task_management_14_emerald_growth",
+      "category": "task_management",
+      "category_name": "Task Management",
+      "title": "14 Emerald Growth",
+      "filename": "14_emerald_growth.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/task_management/14_emerald_growth.xlsx"
+    },
+    {
+      "id": "task_management_15_burgundy_serif",
+      "category": "task_management",
+      "category_name": "Task Management",
+      "title": "15 Burgundy Serif",
+      "filename": "15_burgundy_serif.xlsx",
+      "download_url": "https://githubusercontent.comNemesisBrowser/NemasisGrid-Templates/main/templates/task_management/15_burgundy_serif.xlsx"
+    }
+  ]
+}
