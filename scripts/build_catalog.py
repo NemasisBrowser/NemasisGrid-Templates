@@ -3,7 +3,7 @@ from pathlib import Path
 
 USERNAME = "NemesisBrowser"
 REPO = "NemasisGrid-Templates"
-BASE_RAW = f"https://githubusercontent.com{USERNAME}/{REPO}/main"
+BASE_RAW = "https://raw.githubusercontent.com/NemasisBrowser/NemasisGrid-Templates/main"
 TEMPLATES_DIR = Path("templates")
 
 catalog = {"categories": [], "templates": []}
