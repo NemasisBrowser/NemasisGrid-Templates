@@ -99,6 +99,11 @@
       "id": "task_management",
       "name": "Task Management",
       "count": 15
+    },
+    {
+      "id": "timesheets",
+      "name": "Timesheets",
+      "count": 15
     }
   ],
   "templates": [
@@ -2501,6 +2506,126 @@
       "title": "15 Okr Results Weighted Value Roi Sheet",
       "filename": "15_okr_results_weighted_value_roi_sheet.xlsx",
       "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisGrid-Templates/main/templates/task_management/15_okr_results_weighted_value_roi_sheet.xlsx"
+    },
+    {
+      "id": "timesheets_01_weekly_hourly_quarterly_forecast",
+      "category": "timesheets",
+      "category_name": "Timesheets",
+      "title": "01 Weekly Hourly Quarterly Forecast",
+      "filename": "01_weekly_hourly_quarterly_forecast.xlsx",
+      "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisGrid-Templates/main/templates/timesheets/01_weekly_hourly_quarterly_forecast.xlsx"
+    },
+    {
+      "id": "timesheets_02_biweekly_payroll_monthly_ledger_summary",
+      "category": "timesheets",
+      "category_name": "Timesheets",
+      "title": "02 Biweekly Payroll Monthly Ledger Summary",
+      "filename": "02_biweekly_payroll_monthly_ledger_summary.xlsx",
+      "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisGrid-Templates/main/templates/timesheets/02_biweekly_payroll_monthly_ledger_summary.xlsx"
+    },
+    {
+      "id": "timesheets_03_monthly_timecard_unit_cost_volume_estimator",
+      "category": "timesheets",
+      "category_name": "Timesheets",
+      "title": "03 Monthly Timecard Unit Cost Volume Estimator",
+      "filename": "03_monthly_timecard_unit_cost_volume_estimator.xlsx",
+      "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisGrid-Templates/main/templates/timesheets/03_monthly_timecard_unit_cost_volume_estimator.xlsx"
+    },
+    {
+      "id": "timesheets_04_freelance_billable_3_stage_breakdown_matrix",
+      "category": "timesheets",
+      "category_name": "Timesheets",
+      "title": "04 Freelance Billable 3 Stage Breakdown Matrix",
+      "filename": "04_freelance_billable_3_stage_breakdown_matrix.xlsx",
+      "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisGrid-Templates/main/templates/timesheets/04_freelance_billable_3_stage_breakdown_matrix.xlsx"
+    },
+    {
+      "id": "timesheets_05_client_retainer_annual_performance_scorecard",
+      "category": "timesheets",
+      "category_name": "Timesheets",
+      "title": "05 Client Retainer Annual Performance Scorecard",
+      "filename": "05_client_retainer_annual_performance_scorecard.xlsx",
+      "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisGrid-Templates/main/templates/timesheets/05_client_retainer_annual_performance_scorecard.xlsx"
+    },
+    {
+      "id": "timesheets_06_contractor_invoice_resource_capacity_planner",
+      "category": "timesheets",
+      "category_name": "Timesheets",
+      "title": "06 Contractor Invoice Resource Capacity Planner",
+      "filename": "06_contractor_invoice_resource_capacity_planner.xlsx",
+      "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisGrid-Templates/main/templates/timesheets/06_contractor_invoice_resource_capacity_planner.xlsx"
+    },
+    {
+      "id": "timesheets_07_overtime_tracker_batch_pricing_margin_sheet",
+      "category": "timesheets",
+      "category_name": "Timesheets",
+      "title": "07 Overtime Tracker Batch Pricing Margin Sheet",
+      "filename": "07_overtime_tracker_batch_pricing_margin_sheet.xlsx",
+      "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisGrid-Templates/main/templates/timesheets/07_overtime_tracker_batch_pricing_margin_sheet.xlsx"
+    },
+    {
+      "id": "timesheets_08_project_time_log_multi_channel_comparison_log",
+      "category": "timesheets",
+      "category_name": "Timesheets",
+      "title": "08 Project Time Log Multi Channel Comparison Log",
+      "filename": "08_project_time_log_multi_channel_comparison_log.xlsx",
+      "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisGrid-Templates/main/templates/timesheets/08_project_time_log_multi_channel_comparison_log.xlsx"
+    },
+    {
+      "id": "timesheets_09_remote_work_log_efficiency_conversion_audit",
+      "category": "timesheets",
+      "category_name": "Timesheets",
+      "title": "09 Remote Work Log Efficiency Conversion Audit",
+      "filename": "09_remote_work_log_efficiency_conversion_audit.xlsx",
+      "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisGrid-Templates/main/templates/timesheets/09_remote_work_log_efficiency_conversion_audit.xlsx"
+    },
+    {
+      "id": "timesheets_10_agency_sprint_variance_compliance_tracker",
+      "category": "timesheets",
+      "category_name": "Timesheets",
+      "title": "10 Agency Sprint Variance Compliance Tracker",
+      "filename": "10_agency_sprint_variance_compliance_tracker.xlsx",
+      "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisGrid-Templates/main/templates/timesheets/10_agency_sprint_variance_compliance_tracker.xlsx"
+    },
+    {
+      "id": "timesheets_11_field_technician_rate_multiplier_calculator",
+      "category": "timesheets",
+      "category_name": "Timesheets",
+      "title": "11 Field Technician Rate Multiplier Calculator",
+      "filename": "11_field_technician_rate_multiplier_calculator.xlsx",
+      "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisGrid-Templates/main/templates/timesheets/11_field_technician_rate_multiplier_calculator.xlsx"
+    },
+    {
+      "id": "timesheets_12_consultant_daily_regional_segment_rollup",
+      "category": "timesheets",
+      "category_name": "Timesheets",
+      "title": "12 Consultant Daily Regional Segment Rollup",
+      "filename": "12_consultant_daily_regional_segment_rollup.xlsx",
+      "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisGrid-Templates/main/templates/timesheets/12_consultant_daily_regional_segment_rollup.xlsx"
+    },
+    {
+      "id": "timesheets_13_shift_clock_in_retention_completion_log",
+      "category": "timesheets",
+      "category_name": "Timesheets",
+      "title": "13 Shift Clock In Retention Completion Log",
+      "filename": "13_shift_clock_in_retention_completion_log.xlsx",
+      "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisGrid-Templates/main/templates/timesheets/13_shift_clock_in_retention_completion_log.xlsx"
+    },
+    {
+      "id": "timesheets_14_department_hours_budget_vs_actual_variance",
+      "category": "timesheets",
+      "category_name": "Timesheets",
+      "title": "14 Department Hours Budget Vs Actual Variance",
+      "filename": "14_department_hours_budget_vs_actual_variance.xlsx",
+      "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisGrid-Templates/main/templates/timesheets/14_department_hours_budget_vs_actual_variance.xlsx"
+    },
+    {
+      "id": "timesheets_15_annual_billable_weighted_value_roi_sheet",
+      "category": "timesheets",
+      "category_name": "Timesheets",
+      "title": "15 Annual Billable Weighted Value Roi Sheet",
+      "filename": "15_annual_billable_weighted_value_roi_sheet.xlsx",
+      "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisGrid-Templates/main/templates/timesheets/15_annual_billable_weighted_value_roi_sheet.xlsx"
     }
   ]
 }

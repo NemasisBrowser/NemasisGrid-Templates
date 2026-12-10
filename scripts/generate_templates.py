@@ -60,6 +60,7 @@ CATEGORIES = {
     "investing": ("Portfolio", ["Stock Holdings", "Dividend Yield", "Rebalance", "Rental ROI", "Crypto Cost", "Covered Call", "401k & IRA", "Fair Value", "Expense Ratio", "Startup Cap", "Bond Ladder", "Monthly Div", "Trade Journal", "REIT Yield", "Tax-Loss"]),
     "data_analysis": ("Analytics", ["A/B Conversion", "Cohort Matrix", "Funnel Drop", "Likert Survey", "Bounce Audit", "Variance Model", "Feature Adoption", "Call Duration", "Price Elasticity", "Defect Pareto", "Attribution", "Churn Scoring", "Demand Forecast", "NPS Tracker", "Latency P99"]),
     "finance": ("Finance Model", ["Mortgage Amort", "Auto Loan", "Compound Growth", "Cash Flow", "Debt Snowball", "Break-Even", "SaaS DCF", "Nest Egg Calc", "Credit APR", "Working Capital", "Cap Dilution", "Lease vs Buy", "FX Hedge", "Emergency Fund", "Debt Coverage"]),
+    "timesheets": ("Timesheet", ["Weekly Hourly", "Biweekly Payroll", "Monthly Timecard", "Freelance Billable", "Client Retainer", "Contractor Invoice", "Overtime Tracker", "Project Time Log", "Remote Work Log", "Agency Sprint", "Field Technician", "Consultant Daily", "Shift Clock-In", "Department Hours", "Annual Billable"]),
 }
 
 def build_workbook(cat_id, idx, domain_prefix, theme, subtype):
@@ -164,3 +165,4 @@ for cat_id, (_, prefixes) in CATEGORIES.items():
         build_workbook(cat_id, idx, prefix, THEMES[idx], SUBTYPES[idx])
 
 print("Generated 300 uniquely named, distinct-style .xlsx templates.")
+
