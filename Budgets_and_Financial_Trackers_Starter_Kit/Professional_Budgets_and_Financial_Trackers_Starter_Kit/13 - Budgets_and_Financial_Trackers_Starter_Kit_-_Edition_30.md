@@ -1,0 +1,18 @@
+# Budgets and Financial Trackers Starter Kit - Edition 30
+
+## Sheet Info
+Title: NemasisGrid Budget Tracker
+Subtitle: July 2026
+
+## Monthly Budget
+Category | Planned | Actual | Difference
+Rent & Utilities | 1450 | 1420 | 30
+Marketing | 600 | 540 | 60
+Software | 220 | 220 | 0
+Travel | 300 | 360 | -60
+Supplies | 150 | 110 | 40
+Total | 2720 | 2650 | 70
+
+## Notes
+Owner: Casey Brooks
+Review Date: 30 July 2026

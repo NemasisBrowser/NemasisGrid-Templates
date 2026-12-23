@@ -1,0 +1,16 @@
+# KPI Dashboards - Edition 39
+
+## Sheet Info
+Title: NemasisGrid Sheet
+Subtitle: KPI Dashboards
+
+## Data
+Item | Owner | Date | Status | Notes
+Plan and scope | Jamie Rivera | 16 Jun | Done | Confirmed with team
+Collect inputs | Morgan Blake | 18 Jun | In Progress | 4 of 6 received
+Review draft | Alex Morgan | 21 Jun | Not Started | 
+Final sign-off | Jamie Rivera | 24 Jun | Not Started | 
+
+## Notes
+Topic: NemasisGrid
+Owner: Jamie Rivera
